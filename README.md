@@ -25,6 +25,14 @@ Entre seus principais objetivos estão:
 
 ---
 
+## 🌐 Plataforma Online
+
+A interface de gerenciamento está disponível publicamente no seguinte endereço:
+
+👉 [Colmeia Digital](https://www.colmeiadigital.site/)
+
+---
+
 ## 🧰 Tecnologias Utilizadas
 
 - React.js
